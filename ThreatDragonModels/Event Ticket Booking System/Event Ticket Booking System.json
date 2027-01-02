@@ -1,0 +1,21 @@
+{
+  "version": "2.6.2",
+  "release_version": "",
+  "released_at": "",
+  "summary": {
+    "title": "Event Ticket Booking System",
+    "owner": "Palakben Satishbhai Maisuriya",
+    "description": "A web application for users to browse events, purchase tickets and transfer tickets. Organizers can create and manage events.",
+    "id": 0
+  },
+  "detail": {
+    "configuration": {
+      "renderMarkdown": true
+    },
+    "contributors": [],
+    "diagrams": [],
+    "diagramTop": 0,
+    "reviewer": "",
+    "threatTop": 0
+  }
+}
